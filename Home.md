@@ -42,7 +42,7 @@ that can represent a coordinate at a 3-dimensional world
  ## EdgeData:
 this class represent an edge between to vertices in a graph, the EdgeData implements from the edge_data interface
 
-### ob=bjex=cts of the EdgeData class:
+### objects of the EdgeData class:
 * **Src** - the edge class conation object that contains the id of the source vertex of the edge
 * **Dest **- an object that contains the id of the destination vertex of the edge
 * **Edge_Info **- info that holds information about the specific edge
@@ -71,72 +71,72 @@ the edges of the graph are represented by two collection one that holds informat
 * **Graph_Edges_go_in** - a collection of edges that go into the node in the graph, this collection is a hashmap inside of a hashmap, the main key is the id of the source node and the value is another hashmap that contains all the edges going in this node, the inner hashmap key id the id of the destination node of the specific edge
 * **Graph_Edges_go_out** - a collection of edges that go out from a node in the graph, this collection is a hashmap inside of a hashmap, the main key is the id of the source node and the value is another hashmap that contains all the edges going out from this node, the inner hashmap key id the id of the source node of the specific edge
 
-functions in the DWGraph_DS class:
-* getNode - get a vertex from the graph by the vertex id, if there is no such a vertex return null
-* getEdge - get an edge from the graph by the edge source vertex id and the destination vertex id, if there is no such an edge return null
-* addNode -add a new node to the graph; if this node id already exists do not add the node
-* connect - connect between two vertices in the graph only if the two of the vertices are in the graph, by the id of the source vertex and the id of the destination vertex. 
+### functions in the DWGraph_DS class:
+* **getNode** - get a vertex from the graph by the vertex id, if there is no such a vertex return null
+* **getEdge** - get an edge from the graph by the edge source vertex id and the destination vertex id, if there is no such an edge return null
+* **addNode** -add a new node to the graph; if this node id already exists do not add the node
+* **connect** - connect between two vertices in the graph only if the two of the vertices are in the graph, by the id of the source vertex and the id of the destination vertex. 
 if the edge already exists do nothing, if inserted exists edge with a different weight the function just change the edge weight
-* getV - this function returns a collection of all of the vertices in the graph, this function operates at O(1).
+* **getV** - this function returns a collection of all of the vertices in the graph, this function operates at O(1).
  that because the collection used in the graph to hold the vertices is a hashmap.
-* getE - this function returns the collection of edges that goes out from the vertex id that the function gets.
+* **getE** - this function returns the collection of edges that goes out from the vertex id that the function gets.
 the function operates at O(1) because the information about the edges in the graph kept in a hashmap inside of a hashmap.
-* remove node- this function removes a vertex from the graph if the vertex exists in the graph, the function also delete all of the edges that are going out from the vertex, and all of the edges that go into that vertex
-* remove edge - this function removes an edge between two vertices in the graph, remove the edge only if the two vertices and the edge exists in the graph.
-* node size - return the number of vertices in the graph, operates at O(1) because it returns the size of the collection of the vertices.
-* edge size- return the number of the edges in the graph, operate at O(1) that is because the function uses the object edge counter that counts the number of edges.
-* get MC- return the number of changes in the graph at O(1), the function uses the MC counter to return the number of changes.
-* equals - return true or false if the object of type graph that the function gets is equal to the current graph. 
+* **remove node**- this function removes a vertex from the graph if the vertex exists in the graph, the function also delete all of the edges that are going out from the vertex, and all of the edges that go into that vertex
+* **remove edge** - this function removes an edge between two vertices in the graph, remove the edge only if the two vertices and the edge exists in the graph.
+* **node size** - return the number of vertices in the graph, operates at O(1) because it returns the size of the collection of the vertices.
+* **edge size**- return the number of the edges in the graph, operate at O(1) that is because the function uses the object edge counter that counts the number of edges.
+* **get MC**- return the number of changes in the graph at O(1), the function uses the MC counter to return the number of changes.
+* **equals** - return true or false if the object of type graph that the function gets is equal to the current graph. 
 compare the number of vertices, edges, and check if all of the vertices are similar, and if the edges are equal.
 
- DWGraph_Algo:
+ ## DWGraph_Algo:
 this class represents an algorithm that operates on a Weighted Directed Graph, the  DWGraph_Algo implements from the  dw_graph_algorithms interface.
 
-objects in the  DWGraph_Algo class:
-* Graph1 - is a Weighted Directed Graph that the class operates on.
+### objects in the  DWGraph_Algo class:
+* **Graph1** - is a Weighted Directed Graph that the class operates on.
 
 functions in the DWGraph_Algo class:
-* init - initiate a graph, by the graph the function gets
-* get graph - return the current graph that the algorithms operate on 
-* copy - return a deep copy of the graph by copying all the nodes and the edges that go out from each node.
-* is connected - this function returns true or false if the graph is connected or not, return true only if from any vertex in the graph it can be reached to any other vertex.
+* **init** - initiate a graph, by the graph the function gets
+* **get graph** - return the current graph that the algorithms operate on 
+* **copy** - return a deep copy of the graph by copying all the nodes and the edges that go out from each node.
+* **is connected** - this function returns true or false if the graph is connected or not, return true only if from any vertex in the graph it can be reached to any other vertex.
 doing so by first chose a vertex and from the graph and use an inner function path_to_all,
  that returns true if it can be reached from this vertex to all of the vertices in the graph.
 if the inner function returns true that creates a copy of the graph with the same vertices but all of the edges go the opposite way, doing so with the inner function copy_backward.
 then check, if the new graph is connected with the same vertex, if so return true. else false.
-* shortest Path Dist - return the shortest path from a vertex in the graph to a second vertex.
+* **shortest Path Dist** - return the shortest path from a vertex in the graph to a second vertex.
 return the distance only if there is a valid path from one vertex to the second and only if the vertex is in the graph, if not return -1. calculate the path by an inner function  short_path_by_edge
-* shortestPath -this function returns a list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
+* **shortestPath** -this function returns a list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
 doing so by using an inner function that returns a hashmap that contains all of the vertices in the path and their privies vertex in the path, with this information the function create a list ordered by the id of the vertices in the path
-* short_path_by_edge - this an inner function that uses an inner class called node extend, this class gets a node and uses its id, and holds information about his previous - parent and its distance from a source node.
+* **short_path_by_edge** - this an inner function that uses an inner class called node extend, this class gets a node and uses its id, and holds information about his previous - parent and its distance from a source node.
 this function return a hashmap conation all of the nodes extends that their node in the path from the two nodes, the function uses the Dijkstra algorithm to find the shortest [ath between two vertices
-* save - this function crate a string ordered in a JSON pattern that conation all of the graph information and save the JSON to a file by the name of the string the function gets
-* load - load a graph and initiate the graph to the graph algorithms, loading the graph from a file named by the string the function gets.
+* **save** - this function crate a string ordered in a JSON pattern that conation all of the graph information and save the JSON to a file by the name of the string the function gets
+* **load** - load a graph and initiate the graph to the graph algorithms, loading the graph from a file named by the string the function gets.
 this function uses an inner class called directed_weighted_graph_json_deserializer,
 this class can create a graph by two types of JSON, after crating the graph return it,
 
-The Pokemons game:
+# The Pokemons game:
 
 the pokemon game is a game that operates by a server created by Boaz. Benmosche, the game contains 24 levels (0-23), each level operates with a graph, number of agents, and a number of pokemones.
 the purpose of the agents in the game is to eat as many pokemons as possible and get a higher score with the lowest number of moves they can make.
 each level had a different time to be completed, in our program, we create an algorithm that operates the agents that they will collect the higher score possible with the minimum number of moves. to complete the algorithm in the class Ex2, a class that operates the algorithms on the levels, the class uses many classes such as CL_Agent, Arena, CL_Pokemon.
 each level is represented on the screen with a graph, the agent's moves, pokemons , and the time lest to the specific level.
 
-Ex2:
+## Ex2:
 
 this class operates as a test class to the algorithms to make a higher score with the lowest amount of moves. the Ex2 class implements from the Runnable interface. 
 
-objects in the Ex2 class:
-* id - represent the id that the user insert then he can save his score with the id he inserted to the server.
-* scenario - the number of scenarios that the user will enter to play at, the number of levels 0-23.
-* user - refer to the thread that will run while using the function run in the class.
-* _screen - refer to a frame object that is a new window that the panel will operate on.
-* game_arena - an arena object that helps to calculate data for the algorithms in the Ex2.
-* entry - refer to the object that operates the window open at the begging of the game to calculate data about the id of the user and the scenario he chose.
-* panel - the panel refers to the graphic context shown in the frame window.
+### objects in the Ex2 class:
+* **id** - represent the id that the user insert then he can save his score with the id he inserted to the server.
+* **scenario** - the number of scenarios that the user will enter to play at, the number of levels 0-23.
+* **user** - refer to the thread that will run while using the function run in the class.
+* **_screen** - refer to a frame object that is a new window that the panel will operate on.
+* **game_arena** - an arena object that helps to calculate data for the algorithms in the Ex2.
+* **entry** - refer to the object that operates the window open at the begging of the game to calculate data about the id of the user and the scenario he chose.
+* **panel** - the panel refers to the graphic context shown in the frame window.
 
-functions in the Ex2 class:
-*main - the main call the run function in two options, the first option is the 
+### functions in the Ex2 class:
+* **main** - the main call the run function in two options, the first option is the 
 the user inserts the id and the scenario number to the command line and then the thread run, the second option is the user can insert the id and scenario through the entry window.
 * run - this function operates as the run for the thread in the Ex2 class.
 this function first creates a game base on the scenario number the user insert, then login to the game with the id the user inserts.
