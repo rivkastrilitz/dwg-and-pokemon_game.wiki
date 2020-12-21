@@ -183,76 +183,76 @@ the Arena class help to contain information about the game, information about ag
 * **GraphRange** - return the range of the graph in a two-dimensional range
 * **w2f** - get the graph range and resize it to the frame 
 * **correct_pokemon_edge** - the function get a pokemon and return the edge that this pokemon is located in the graph by the pokemkn location
-* isOnEdge - there is 3 function with this name,  this function used by the correct_pokemon_edge to determine the pokemon correct edge on the graph.
-* init_Agents_by_game - this function sets the collection of the agents by the information from the game that the function gets as a string.
+* **isOnEdge** - there is 3 function with this name,  this function used by the correct_pokemon_edge to determine the pokemon correct edge on the graph.
+* **init_Agents_by_game** - this function sets the collection of the agents by the information from the game that the function gets as a string.
 the function create the collection and add al the details from the JSON string to each agent
-* get_Agents_update - update all the agents in the arena, update each agent by the JSON string the function gets, use the inner function update_agent to update each agent.
-* get_Agents_info - return a collection of the agents
-* pokemon_contain - the function gets an agent and returns true if the pokemon the agent is looking for is still in the game
-* pokemon_in_search - the function get a pokemon and return if the pokemon is being searched by any agent
-* json2Pokemons_update - the function gets a JSON string that contains information about the pokemons in the game, and with the information update the information about the pokemons in the arena.
-* closest_pokemon - the function gets an agent and returns the closest pokemon 
+* **get_Agents_update** - update all the agents in the arena, update each agent by the JSON string the function gets, use the inner function update_agent to update each agent.
+* **get_Agents_info** - return a collection of the agents
+* **pokemon_contain** - the function gets an agent and returns true if the pokemon the agent is looking for is still in the game
+* **pokemon_in_search** - the function get a pokemon and return if the pokemon is being searched by any agent
+* **json2Pokemons_update** - the function gets a JSON string that contains information about the pokemons in the game, and with the information update the information about the pokemons in the arena.
+* **closest_pokemon** - the function gets an agent and returns the closest pokemon 
 from the pokemons that no agent is looking for them.
-* on_pokemon_edge - return true if one of the agents is currently on the same edge as the pokemon is in a search for.
+* **on_pokemon_edge** - return true if one of the agents is currently on the same edge as the pokemon is in a search for.
  
- CL_Agent:
+##  CL_Agent:
 this class refer to an agent and the information about the specific agent
 this class is used by the Arena class.
 
-objects in the Arena class:
-* _curr_edge - refer to the current edge that the agent is located on
-* _gg - refer to the graph the agent operate on 
-* _curr_node - refer to the last vertex the agent went from or is located at
-* _id - an id of the agent
-* _value - return the current value of the agent, can be changed after eating a pokemon
-* _curr_fruit - refer to the pokemon the agent is in a search for
-* _pos - the position of the agent.
-*  _speed - the speed of the agent
-* point_arg - this collection holds the information about the id of the vertices in the agent path
-* node_counter - refer to the pointer to the current vertex in the path of the agent to the pokemon.
+### objects in the Arena class:
+* **_curr_edge** - refer to the current edge that the agent is located on
+* **_gg** - refer to the graph the agent operate on 
+* **_curr_node** - refer to the last vertex the agent went from or is located at
+* **_id** - an id of the agent
+* **_value** - return the current value of the agent, can be changed after eating a pokemon
+* **_curr_fruit** - refer to the pokemon the agent is in a search for
+* **_pos** - the position of the agent.
+* **_speed** - the speed of the agent
+* **point_arg** - this collection holds the information about the id of the vertices in the agent path
+* **node_counter** - refer to the pointer to the current vertex in the path of the agent to the pokemon.
 
-functions in the CL_Agent class:
-* update - update the agent detail by the JSON string the function gets
-* get Src Node - return the source vertex the agent went from
-* toJSON - a function that generates a JSON string from the information of the agent.
-* setMoney - set the current value of the agent.
-* setCurrNode - set the current node of the agent.
-* isMoving - return true or false if the agent is on a move 
-* toString - return a JSON string of the agent
-* getID - return the id of the agent 
-* getLocation - return the current location of the agent
-* getValue - return the current value of the agent
-* get Next Node - return the destination vertex for the agent
-* get Speed - return the speed of the agent
-* set Spee - set the speed of the agent 
-* get_curr_fruit - return the current pokemon that the agent is looking for 
-* set_curr_fruit - set the pokemon that the agent will look for 
-* get_curr_edge - return the current edge of the agent by the nodes
-* set Point_arg - set the collection of the agents by a list of nodes that go in the new path o the pokemon, use the list the function gets, and update the path.
-* getPoint_arg - return the collection of nodes in the path.
-* add_node_count - add 1 to the node counter that point to the current node in the path
-* getNode_counter - return the node counter 
-* setNode_counter - set the node counter that point to the node in the path
+### functions in the CL_Agent class:
+* **update** - update the agent detail by the JSON string the function gets
+* **get Src Node** - return the source vertex the agent went from
+* **toJSON** - a function that generates a JSON string from the information of the agent.
+* **setMoney** - set the current value of the agent.
+* **setCurrNode** - set the current node of the agent.
+* **isMoving** - return true or false if the agent is on a move 
+* **toString** - return a JSON string of the agent
+* **getID** - return the id of the agent 
+* **getLocation** - return the current location of the agent
+* **getValue** - return the current value of the agent
+* **get Next Node** - return the destination vertex for the agent
+* **get Speed** - return the speed of the agent
+* **set Spee** - set the speed of the agent 
+* **get_curr_fruit** - return the current pokemon that the agent is looking for 
+* **set_curr_fruit** - set the pokemon that the agent will look for 
+* **get_curr_edge** - return the current edge of the agent by the nodes
+* **set Point_arg** - set the collection of the agents by a list of nodes that go in the new path o the pokemon, use the list the function gets, and update the path.
+* **getPoint_arg** - return the collection of nodes in the path.
+* **add_node_count** - add 1 to the node counter that point to the current node in the path
+* **getNode_counter** - return the node counter 
+* **setNode_counter** - set the node counter that point to the node in the path
 
- CL_Pokemon:
+##  CL_Pokemon:
 the  CL_Pokemon class refers to the pokemons in the game, the class contains information about the pokemon.
 
-objects in the CL_Pokemon class:
-* _edge - refer to the edge the pokemon is located on
-* _value - the value of the pokemon 
-*  _type - the type of the pokemon ,  if the id of the source node of the edge is bigger than the id of the destination node the type is 1 if the opposite the type is -1.
-* _pos - the position of the pokemon by a 3-dimensional point.
+### objects in the CL_Pokemon class:
+* **_edge** - refer to the edge the pokemon is located on
+* **_value** - the value of the pokemon 
+* **_type** - the type of the pokemon ,  if the id of the source node of the edge is bigger than the id of the destination node the type is 1 if the opposite the type is -1.
+* **_pos** - the position of the pokemon by a 3-dimensional point.
 
-functions in the CL_Pokemon class:
-* toString - return a string of the information about the pokemon
-* get_edge - return the edge of the pokemon
-* getLocation - return the location of the pokemon by a 3-dimensional point
-* getType - return the type of the pokemon
-* getValue - return the value of the pokemon
-* compareTo - a corporation function that compares pokemons by their value
-* equals - return true only if the pokemons are equal, by their value, location, and type.
+### functions in the CL_Pokemon class:
+* **toString** - return a string of the information about the pokemon
+* **get_edge** - return the edge of the pokemon
+* **getLocation** - return the location of the pokemon by a 3-dimensional point
+* **getType** - return the type of the pokemon
+* **getValue** - return the value of the pokemon
+* **compareTo** - a corporation function that compares pokemons by their value
+* **equals** - return true only if the pokemons are equal, by their value, location, and type.
 
-Panel:
+## Panel:
 this class represents a simple GUI class, should represent the graphic context of the game. this class extends JPanel
 
  ### objects in the CL_Pokemon class:
