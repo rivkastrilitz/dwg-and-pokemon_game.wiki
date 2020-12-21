@@ -349,4 +349,4 @@ This class represents a simple 1D range of shape.
 * **get Frame** - return the frame
 
 ## login window to the pokemon game:
-
+![main pic](https://github.com/rivkastrilitz/Ex2/issues/1#issue-772070146)
