@@ -255,95 +255,95 @@ functions in the CL_Pokemon class:
 Panel:
 this class represents a simple GUI class, should represent the graphic context of the game. this class extends JPanel
 
- objects in the CL_Pokemon class:
-* ar - the Arena object that contains information about the game
-* _w2f - refer to a Range2Range object, that represents the location of the graph.
+ ### objects in the CL_Pokemon class:
+* **ar** - the Arena object that contains information about the game
+* **_w2f** - refer to a Range2Range object, that represents the location of the graph.
 
- functions in the panel class:
-* update - update the arena object of the panel
-* update Frame - update the frame, and making adjustment between world range and frame range
-.* paint - paint the pokemones , graph, agents, and all the detail in the graphics context.
-*drawInfo - a function that used in the paint function
-* drawGraph - draw the graph with his nodes and edges.
-* draw Pokemons - draws different types of pokemons according to their position on the graph edges
-* drawAgants - drawing the agents and their value on the graph
-* drawNode - draw a node in the graph
-* draw Edge - draw an edge from the graph.
-* draw Clock - draw a cloak that counts the time to the end of the game
-* draw Title- draw a tittle in the graphic context of the game
-* draw level - draw on the screen the level of the game 
+ ### functions in the panel class:
+* **update** - update the arena object of the panel
+* **update Frame** - update the frame, and making adjustment between world range and frame range
+* **paint** - paint the pokemones , graph, agents, and all the detail in the graphics context.
+* **drawInfo** - a function that used in the paint function
+* **drawGraph** - draw the graph with his nodes and edges.
+* **draw Pokemons** - draws different types of pokemons according to their position on the graph edges
+* **drawAgants** - drawing the agents and their value on the graph
+* **drawNode** - draw a node in the graph
+* **draw Edge** - draw an edge from the graph.
+* **draw Clock** - draw a cloak that counts the time to the end of the game
+* **draw Title**- draw a tittle in the graphic context of the game
+* **draw level** - draw on the screen the level of the game 
 
-frame: 
+## frame: 
 the frame is a window that the panel is operating in it 
 this class extends JFrame
 
-entry panel:
+## entry panel:
 the enter panel is a window that shows at the beginning of a game and gets an id and scenario from the user. this class extends JPanel and implements ActionListener.
 
-objects in the entry panel class:
-* bottom - the bottom to start the game
-* L_level - refer to the label of the level bar
-* T_level - refer to the text of the level.
-* L_id - refer to the label of the id bar
-* T_id - refer to the text of the id.
-* title - refers to the title in the graphic window.
+### objects in the entry panel class:
+* **bottom** - the bottom to start the game
+* **L_level** - refer to the label of the level bar
+* **T_level** - refer to the text of the level.
+* **L_id** - refer to the label of the id bar
+* **T_id** - refer to the text of the id.
+* **title** - refers to the title in the graphic window.
 
-functions in the entry panel class:
-* actionPerformed - preform the start of the game and save the id and scenario the user entered when the user presses the bottom.
+### functions in the entry panel class:
+* **actionPerformed** - preform the start of the game and save the id and scenario the user entered when the user presses the bottom.
 
-Point3D: 
+## Point3D: 
 
 this class represents a 3-dimensional point, the class implements from  geo_location and Serializable. uses by the location of the agents and pokemons
 
-objects in the Point3D class:
-* serialVersionUID - refer to the serial version.
-* EPS1, EPS2, EPS = help in the calculate of the distance between to points.
-* ORIGIN - refer to a point3d
-* x - the value of x 
-* y - value of y
-* z - value of z
+### objects in the Point3D class:
+* **serialVersionUID** - refer to the serial version.
+* **EPS1, EPS2, EPS** = help in the calculate of the distance between to points.
+* **ORIGIN** - refer to a point3d
+* **x** - the value of x 
+* **y** - value of y
+* **z** - value of z
 
-functions in the Point3D class:
-* x - return the value of x.
-* y -  return the value of y.
-* z - return the value of.
-* toString - creates a string that contains information about the point
-* distance - returns the distance from the current point to another one.
-* equals -  return true only if the two-point are equals bt the values of, x, y,z
+### functions in the Point3D class:
+* **x** - return the value of x.
+* **y** -  return the value of y.
+* **z** - return the value of.
+* **toString** - creates a string that contains information about the point
+* **distance** - returns the distance from the current point to another one.
+* **equals** -  return true only if the two-point are equals bt the values of, x, y,z
 
-Range:
+## Range:
 This class represents a simple 1D range of shape.
 
-objects in the Range class:
-* _min - refer to the minimum position possible
-* _max - refer to the maximum position possible
+### objects in the Range class:
+* **_min** - refer to the minimum position possible
+* **_max** - refer to the maximum position possible
 
-functions in the Point3D class:
-* toString - create a string that contains information of the range 
-* isEmpty - return if the minimum is bigger than the max
-*  get_max - return the max
-* get_length - return the length of the range
-* set_max - set the max
-* get_min - get the minimum.
-* set_min - set the minimum.
-* get Portion - return the portion by the min
-* from Portion - return portion by the length and min
+### functions in the Point3D class:
+* **toString** - create a string that contains information of the range 
+* **isEmpty** - return if the minimum is bigger than the max
+* **get_max** - return the max
+* **get_length** - return the length of the range
+* **set_max** - set the max
+* **get_min** - get the minimum.
+* **set_min** - set the minimum.
+* **get Portion** - return the portion by the min
+* **from Portion** - return portion by the length and min
  
-Range2D:
+## Range2D:
  this class contains two Range objects
 
-objects in the Range class:
-* _y_range - the y range 
-* _x_range - the x range 
+### objects in the Range class:
+* **_y_range** - the y range 
+* **_x_range** - the x range 
 
-functions in the Range class:
-* get Portion - return a portion as a 3d point by the location and get portion range
-* from Portion - return a portion as a 3d point by the location and from portion range
+### functions in the Range class:
+* **get Portion** - return a portion as a 3d point by the location and get portion range
+* **from Portion** - return a portion as a 3d point by the location and from portion range
 
-Range2Range:
+## Range2Range:
  This class represents a simple world 2 frame conversion
 
-objects in the Range2Range class:
-* world2frame - get the location to compare to the world
-* get World - return the world
-* get Frame - return the frame
+### objects in the Range2Range class:
+* **world2frame** - get the location to compare to the world
+* **get World** - return the world
+* **get Frame** - return the frame
