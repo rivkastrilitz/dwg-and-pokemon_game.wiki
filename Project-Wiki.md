@@ -347,3 +347,6 @@ This class represents a simple 1D range of shape.
 * **world2frame** - get the location to compare to the world
 * **get World** - return the world
 * **get Frame** - return the frame
+
+## login window to the pokemon game:
+
