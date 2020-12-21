@@ -138,7 +138,7 @@ this class operates as a test class to the algorithms to make a higher score wit
 ### functions in the Ex2 class:
 * **main** - the main call the run function in two options, the first option is the 
 the user inserts the id and the scenario number to the command line and then the thread run, the second option is the user can insert the id and scenario through the entry window.
-* run - this function operates as the run for the thread in the Ex2 class.
+* **run** - this function operates as the run for the thread in the Ex2 class.
 this function first creates a game base on the scenario number the user insert, then login to the game with the id the user inserts.
 then initiate the graph to the graph algorithm by the information about the graph from the game. set the arena object to contain the graph and the pokemons.
 then add all the agents to the game with the start vertex next to the pokemons with the highest value.
@@ -146,43 +146,43 @@ then add all the agents to the game with the start vertex next to the pokemons w
 while the game is running the information about the pokemons, agents, and time left is updated to the graphic context of the game.
 the function call an inner function to set all the information in the arena, information about the agents and pokemons from the game.
 then make the game move, that the function will not call a huge amount of moves, the function uses the sleep function on the thread. the time the function stated sleep depends on if there are any agents in the same edge with a pokemon or that there are 7 seconds left to the game.
-*init_graph_to_algo - this function get an information string of the graph in the game and a scenario number, then create a file with the scenario number that contains the graph information.
+* **init_graph_to_algo** - this function get an information string of the graph in the game and a scenario number, then create a file with the scenario number that contains the graph information.
 then the graph algorithm loads the file with the graph scenario number.
-* init_pokemones  - this function gets information about the pokemons, creates a list of pekemons then initiates the pokemons in the arena object by the list. then return a Priority Queue of pokemons ordered by the highest vales in the top by the compare to function.
-* add_all_agents - this function adds a number of agents according to the number allowed in the information from the game. 
+* **init_pokemones**  - this function gets information about the pokemons, creates a list of pekemons then initiates the pokemons in the arena object by the list. then return a Priority Queue of pokemons ordered by the highest vales in the top by the compare to function.
+* **add_all_agents** - this function adds a number of agents according to the number allowed in the information from the game. 
 when adding an agent set his starting vertex to be the vertex next to the highest value pokemon available.
 after finish adding the agents set each agent pokemon to search.
 then initiate the arena collection of agents.
-* random_node - return a random node id from the current graph
-* game_full_move - this function is the main function to make the updates according to the string information fron the game.
+* **random_node** - return a random node id from the current graph
+* **game_full_move** - this function is the main function to make the updates according to the string information fron the game.
 first, the function set the pokemons in the arena, then set the agents details in the arena, set the agents pokemon to search, and set the path of vertices agents should take to get to the pokemon they looking for.
-* init_screen - initiate function to the frame in the bigging of the game
+* **init_screen** - initiate function to the frame in the bigging of the game
 
-Arena:
+## Arena:
 the Arena class help to contain information about the game, information about agents, time to the end of the game, pokemons, graph.
  the Arena also contains functions that useful for the algorithms at the Ex2 class. 
 
-objects in the Arena class:
-* EPS1, EPS - this object help to manage the distance of eating a pokemon in the game
-* _gg - represent the graph that the game operates on
-* _pokemons - refer to a collection of the pokemons in the game
-* time - refer to the time until the end of the game
-* _info - refers to information about the game
-* MIN, MAX - refer to a minimum and maximum points
-*  agents_information - a collection that holds all of the information about the agents
+### objects in the Arena class:
+* **EPS1, EPS** - this object help to manage the distance of eating a pokemon in the game
+* **_gg** - represent the graph that the game operates on
+* **_pokemons** - refer to a collection of the pokemons in the game
+* **time** - refer to the time until the end of the game
+* **_info** - refers to information about the game
+* **MIN, MAX** - refer to a minimum and maximum points
+*  **agents_information** - a collection that holds all of the information about the agents
 
-functions in the Arena class:
-* set Time - set the current time to end the game
-* get Time  - get the current time to end
-* set Pokemons - set the collection of pokemons bt the collection gets by the function.
-* set Graph - set the graph that the game operates on, by the graph the function gets.
-* get Pokemons - return a collection of the current pokemon information
-*  get Graph - return the current graph in the arena
-* get_info - return a collection of the information about the arena
-* set_info - set the information about the graph
-* GraphRange - return the range of the graph in a two-dimensional range
-* w2f - get the graph range and resize it to the frame 
-* correct_pokemon_edge - the function get a pokemon and return the edge that this pokemon is located in the graph by the pokemkn location
+### functions in the Arena class:
+* **set Time** - set the current time to end the game
+* **get Time**  - get the current time to end
+* **set Pokemons** - set the collection of pokemons bt the collection gets by the function.
+* **set Graph** - set the graph that the game operates on, by the graph the function gets.
+* **get Pokemons** - return a collection of the current pokemon information
+* **get Graph** - return the current graph in the arena
+* **get_info** - return a collection of the information about the arena
+* **set_info** - set the information about the graph
+* **GraphRange** - return the range of the graph in a two-dimensional range
+* **w2f** - get the graph range and resize it to the frame 
+* **correct_pokemon_edge** - the function get a pokemon and return the edge that this pokemon is located in the graph by the pokemkn location
 * isOnEdge - there is 3 function with this name,  this function used by the correct_pokemon_edge to determine the pokemon correct edge on the graph.
 * init_Agents_by_game - this function sets the collection of the agents by the information from the game that the function gets as a string.
 the function create the collection and add al the details from the JSON string to each agent
