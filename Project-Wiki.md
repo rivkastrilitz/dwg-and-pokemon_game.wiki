@@ -350,3 +350,7 @@ This class represents a simple 1D range of shape.
 
 ## login window to the pokemon game:
 ![main pic](https://github.com/rivkastrilitz/Ex2/issues/1#issue-772070146)
+
+## how the pkemon game look like:
+![pokemon game](https://github.com/rivkastrilitz/Ex2/issues/2#issue-772074359)
+
