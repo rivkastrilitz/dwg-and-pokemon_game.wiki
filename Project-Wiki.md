@@ -354,3 +354,6 @@ This class represents a simple 1D range of shape.
 ## how the pkemon game look like:
 ![pokemon game](https://github.com/rivkastrilitz/Ex2/issues/2#issue-772074359)
 
+## resuls bt score and moves to the pokemon game:
+![game results](https://github.com/rivkastrilitz/Ex2/issues/3#issue-772074961)
+
