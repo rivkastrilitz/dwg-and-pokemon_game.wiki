@@ -84,5 +84,40 @@ each list contain id of all nodes that in the same conected componennt in the gr
 if the nodes have no position we chose to order them like a recktangle to allow us to see the graph in a better way.  
 
 ## part 3
-in this part of the project we make run time compereson between some function of our python project and a privios java project. 
+in this part of the project we make  compereson betwee our python project and a some other solutions .
+### Checking correctnes
+Checking correctness of our project using the same json files we used in a previous
+java project
+for exemple we used the plot function in order to drow the A5 jason file,  represents a graph with 47 vertex that have a position.
+&&&&& A5 &&&&
+and also the A4 graph 
+&&&& a4 &&&&
+### run time comperson
+we make run time comperson between some function in this project and a previous java project.
 for this perpous we added function like conected componennt and conected componennts to the java project.
+&&&&&& java pic's&&&&
+and also run time comperson between our graph algorithms and networkx algorithms.
+to ensure that the comperason is acurate we need to operate the algorithems on the same graph for this perpous we wroght a load function to use in the networkx.
+
+### the run time comperson results are in this matrix:
+&&&&& run time &&&&&
+
+### adding solution graphs
+
+* ** json file that saves graph with no position to the nodes**
+ 
+G_10_80_0 - graph with 10 vertex and 80 edges
+
+G_100_800_0 -graph with 100 vertex and 800 edges
+
+
+* ** json file that saves circle graph with position to the nodes** 
+
+G_10_80_1 - graph with 10 vertex and 80 edges
+
+G_100_800_1 -graph with 100 vertex and 800 edges
+
+G_1000_8000_1 -graph with 1000 vertex and 8000 edges
+
+
+
