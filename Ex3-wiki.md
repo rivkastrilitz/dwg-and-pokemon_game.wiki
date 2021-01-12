@@ -74,8 +74,15 @@ return the distance only if there is a valid path from one vertex to the second 
 1) list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
 doing so by using the perent veriable in the NodeGraph with this information the function create a list ordered by the id of the vertices in the path.
 2) the shortest path distance .the function calculate it by summing .the weight of the edges.
-
-* **short_path_by_edge** - this an inner function that uses an inner class called node extend, this class gets a node and uses its id, and holds information about his previous - parent and its distance from a source node.
-this function return a hashmap conation all of the nodes extends that their node in the path from the two nodes, the function uses the Dijkstra algorithm to find the shortest [ath between two vertices
 * **save_to_json** - this function crate a string ordered in a JSON pattern that conation all of the graph information and save the JSON to a file by the name of the string the function gets
 * **load_from_jason** - load a graph and initiate the graph to the graph algorithms, loading the graph from a file named by the string the function gets.
+* **connected_component** - this function returns an id list of all the nodes that in the same conected component as the given node id.
+by calling the function find_connected_component that uses the bfs algorithm
+ * **connected_components**- this function returns a lists inside list 
+each list contain id of all nodes that in the same conected componennt in the graph.
+ * **plot_graph**- make a visualisation of graph ,this function uses the function find_position that set the nodes in a certain position acording the number of nodes.
+if the nodes have no position we chose to order them like a recktangle to allow us to see the graph in a better way.  
+
+## part 3
+in this part of the project we make run time compereson between some function of our python project and a privios java project. 
+for this perpous we added function like conected componennt and conected componennts to the java project.
