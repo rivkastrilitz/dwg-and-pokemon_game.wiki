@@ -120,4 +120,7 @@ G_100_800_1 -graph with 100 vertex and 800 edges
 G_1000_8000_1 -graph with 1000 vertex and 8000 edges
 
 
-
+###  Computer specifications:
+cpu-1
+i7 cores-4
+memmory-7.8 GB
