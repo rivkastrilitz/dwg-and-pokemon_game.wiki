@@ -53,7 +53,7 @@ the function operates at O(1) because the information about the edges in the gra
 * **remove node**- this function removes a vertex from the graph if the vertex exists in the graph, the function also delete all of the edges that are going out from the vertex, and all of the edges that go into that vertex
 * **remove edge** - this function removes an edge between two vertices in the graph, remove the edge only if the two vertices and the edge exist in the graph.
 * **v_size** - return the number of vertices in the graph, operates at O(1) because it returns the size of the collection of the vertices.
-* *e_size**- return the number of the edges in the graph, operate at O(1) that is because the function uses the edge counter that counts the number of edges.
+* **e_size**- return the number of the edges in the graph, operate at O(1) that is because the function uses the edge counter that counts the number of edges.
 * **get_MC**- return the number of changes in the graph at O(1), the function uses the MC counter to return the number of changes.
 * **equals** - return true or false if the object of type graph that the function gets is equal to the current graph. 
 compare the number of vertices, edges, and check if all of the vertices are similar, and if the edges are equal.
@@ -71,9 +71,9 @@ functions in the GraphAlgo class:
 * **shortest Path Dist** - return the shortest path from a vertex in the graph to a second vertex.
 return the distance only if there is a valid path from one vertex to the second and only if the vertex is in the graph, if not return -1. calculate the path by an inner function  short_path_by_edge
 * **shortestPath** -this function returns a tuple that containes two thingt :
-1) list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
+**1**) list that contains the id of the vertices in the path from one vertex to another vertex, by the two id vertices the function gets, if there is no path between the two vertices or that one of the vertices is not in the graph return null. 
 doing so by using the perent veriable in the NodeGraph with this information the function create a list ordered by the id of the vertices in the path.
-2) the shortest path distance .the function calculate it by summing .the weight of the edges.
+**2**) the shortest path distance .the function calculate it by summing .the weight of the edges.
 * **save_to_json** - this function crate a string ordered in a JSON pattern that conation all of the graph information and save the JSON to a file by the name of the string the function gets
 * **load_from_jason** - load a graph and initiate the graph to the graph algorithms, loading the graph from a file named by the string the function gets.
 * **connected_component** - this function returns an id list of all the nodes that in the same conected component as the given node id.
@@ -88,15 +88,15 @@ in this part of the project we make  compereson betwee our python project and a 
 ### Checking correctnes
 Checking correctness of our project using the same json files we used in a previous
 java project
-for exemple we used the plot function in order to drow the A5 jason file,  represents a graph with 47 vertex that have a position.
+for exemple we used the plot function in order to drow the A5 jason file , represents a graph with 47 vertex that have a position.
 &&&&& A5 &&&&
 and also the A4 graph 
 &&&& a4 &&&&
 ### run time comperson
-we make run time comperson between some function in this project and a previous java project.
+we preformed run time comperson between some function in this project and a previous java project.
 for this perpous we added function like conected componennt and conected componennts to the java project.
 &&&&&& java pic's&&&&
-and also run time comperson between our graph algorithms and networkx algorithms.
+and also run time comperson between our graph algorithms and networkx graph algorithms.
 to ensure that the comperason is acurate we need to operate the algorithems on the same graph for this perpous we wroght a load function to use in the networkx.
 
 ### the run time comperson results are in this matrix:
