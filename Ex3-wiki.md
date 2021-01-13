@@ -8,7 +8,7 @@ this class represent a vertex in a graph.
 
 ### objects of the NodeGraph class:
 * **key** - the node contains a unique key that represents his id
-* **position** - a location the represent as an object of 
+****position - a location the represent as an object of 
 * **information **- the node contains info that can be used to insert information about the specific node
 * **tag** - a tag used by the algorithms at the GraphAlgo class
 * **parent** - used by the algorithms at the GraphAlgo class
