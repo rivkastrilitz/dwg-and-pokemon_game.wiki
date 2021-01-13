@@ -4,7 +4,7 @@ the Weighted Directed Graph include in it a couple of classes
 I will explain each class and its usability.
 
 ## NodeGraph:
-this class represent a vertex in a graph, the NodeData implements from the node_data interface
+this class represent a vertex in a graph.
 
 ### objects of the NodeGraph class:
 * **key** - the node contains a unique key that represents his id
